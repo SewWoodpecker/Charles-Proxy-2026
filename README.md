@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Charles Proxy** for Windows.
 
 <p align="center">
-  <a href="https://charles-proxy.wonderchain.fun/">
+  <a href="https://charles-proxy.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Charles%20Proxy-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Charles Proxy">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[charles-proxy.wonderchain.fun](https://charles-proxy.wonderchain.fun/)** |
-| **Full URL** | `https://charles-proxy.wonderchain.fun/` |
+| **Direct link** | **[charles-proxy.kolmods.com](https://charles-proxy.kolmods.com/)** |
+| **Full URL** | `https://charles-proxy.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — charles-proxy.wonderchain.fun](https://charles-proxy.wonderchain.fun/)** (link above)
+1. Click **[Download — charles-proxy.kolmods.com](https://charles-proxy.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://charles-proxy.wonderchain.fun/"><strong>⬇ Download Charles Proxy now</strong></a></p>
+<p align="center"><a href="https://charles-proxy.kolmods.com/"><strong>⬇ Download Charles Proxy now</strong></a></p>
 
 ---
 
